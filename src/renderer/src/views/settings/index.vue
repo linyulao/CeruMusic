@@ -15,7 +15,6 @@ import {
 
 // Import Section Components
 import AppearanceSection from './sections/AppearanceSection.vue'
-import AISection from './sections/AISection.vue'
 import PlaybackSection from './sections/PlaybackSection.vue'
 import HotkeySection from './sections/HotkeySection.vue'
 import PluginSection from './sections/PluginSection.vue'
@@ -39,12 +38,7 @@ const settingsCategories = [
     icon: PaletteIcon,
     description: '主题、标题栏风格等外观配置'
   },
-  {
-    key: 'ai',
-    label: 'AI 功能',
-    icon: ApiIcon,
-    description: 'DeepSeek API 配置和 AI 相关功能'
-  },
+
   {
     key: 'playlist',
     label: '播放设置',
@@ -85,7 +79,6 @@ const settingsCategories = [
 
 const sectionComponents: Record<string, any> = {
   appearance: AppearanceSection,
-  ai: AISection,
   playlist: PlaybackSection,
   hotkeys: HotkeySection,
   plugins: PluginSection,

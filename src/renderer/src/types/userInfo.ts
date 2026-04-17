@@ -8,7 +8,6 @@ export interface UserInfo {
   topBarStyle?: boolean
   mainColor?: string
   playMode?: PlayMode
-  deepseekAPIkey?: string
   pluginId?: string
   pluginName?: string
   supportedSources?: Sources['supportedSources']

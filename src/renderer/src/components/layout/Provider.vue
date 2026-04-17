@@ -661,7 +661,6 @@ onUnmounted(() => {
             <AudioOutputSettings :embedded="true" />
           </t-dialog>
           <GlobalAudio />
-          <FloatBall />
           <PluginNoticeDialog />
           <UpdateProgress />
           <t-guide v-model="guideCurrent" :steps="guideSteps" @change="onGuideChange" />
